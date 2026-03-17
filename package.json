@@ -1,0 +1,24 @@
+{
+  "name": "daily-english",
+  "version": "1.0.0",
+  "description": "每日英语词汇推送 - 音标、谐音、音节拆解 + Google TTS 真人发音",
+  "main": "daily-english.js",
+  "scripts": {
+    "start": "node daily-english.js",
+    "test": "node daily-english.js --help"
+  },
+  "keywords": [
+    "english",
+    "vocabulary",
+    "pronunciation",
+    "tts",
+    "learning",
+    "openclaw",
+    "skill"
+  ],
+  "author": "Sen Zhang (via AI Assistant 三木)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
